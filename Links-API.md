@@ -1,5 +1,5 @@
-[Portal do desenvolvedor](https://pro.coinmarketcap.com/account)
-[Documetação de autenticação](https://coinmarketcap.com/api/documentation/v1/#section/Authentication)
-[Documentação API](https://coinmarketcap.com/api/documentation/v1/#)
+[Portal do desenvolvedor](https://pro.coinmarketcap.com/account) <br>
+[Documetação de autenticação](https://coinmarketcap.com/api/documentation/v1/#section/Authentication) <br>
+[Documentação API](https://coinmarketcap.com/api/documentation/v1/#) <br>
 
 
